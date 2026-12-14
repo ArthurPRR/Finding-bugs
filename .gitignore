@@ -1,0 +1,6 @@
+# TLA+ / TLC generated files
+*.class
+states/
+*.old
+*.out
+*.tlc
