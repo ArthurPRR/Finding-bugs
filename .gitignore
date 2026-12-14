@@ -4,3 +4,4 @@ states/
 *.old
 *.out
 *.tlc
+.vscode/*
